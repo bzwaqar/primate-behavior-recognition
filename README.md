@@ -17,4 +17,11 @@ The video model beat the pose-based model, most clearly on mean class accuracy. 
 
 **Limitations.** The data is chimpanzees, not monkeys. The pose models were not trained on chimpanzees, so keypoints are approximate. Several test classes contain fewer than 15 clips, so their scores are noisy.
 
-Built with PyTorch, Hugging Face Transformers, OpenCV and scikit-learn, and trained on Kaggle GPUs. The dataset comes from Fuchs et al. (ChimpBehave); please follow its license and citation requirements.
+## Repository contents
+- `notebooks/` - the Kaggle notebook (data download, split, video model, pose extraction, pose classifier, demo)
+- `results/` - results table and demo video
+
+## Dataset
+ChimpBehave (Fuchs et al.): https://github.com/MitchFuchs/ChimpBehave. The dataset is not included here. Please follow its license and citation requirements.
+
+Built with PyTorch, Hugging Face Transformers, OpenCV and scikit-learn, and trained on Kaggle GPUs.

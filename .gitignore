@@ -1,0 +1,7 @@
+chimpbehave/
+*.pt
+*.npy
+*.zip
+*.tar
+__pycache__/
+.ipynb_checkpoints/
